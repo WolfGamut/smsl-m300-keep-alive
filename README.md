@@ -11,7 +11,7 @@ The author has used this keep-alive method with their M300 for two years with no
 3. Double-click **Start.cmd**. On first use it creates a private Python environment in the project folder and installs the audio dependency. Allow the package download through your firewall if prompted.
 4. Leave the playback window open. Press **Ctrl+C** in that window to stop. Buffered audio can take a few seconds to finish.
 
-After setup, double-click the same launcher for offline use. During normal playback the window shows just these two lines:
+After setup, double-click the same launcher for offline use. In the startup messages, **SAKA** stands for **Silent Audio Keep Alive**.
 
 ```text
 Starting SAKA...
