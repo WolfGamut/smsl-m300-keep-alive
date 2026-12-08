@@ -1,0 +1,14 @@
+# Local Python environments and caches
+/.venv/
+/venv/
+/venv311/
+__pycache__/
+*.py[cod]
+
+# Earlier local experiments and unused audio samples
+/audio/
+/keepalive.py
+/keepalive v2.py
+/SAKA_v2.py
+/SAKA_V3.py
+/SAKA_V4.py
