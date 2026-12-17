@@ -1,8 +1,8 @@
 # SMSL M300 Keep Alive
 
-The S.M.S.L M300 USB DAC can go idle between sounds. When the next sound plays, the DAC takes a moment to wake up. That delay can cut off the beginning of a sound or swallow a short app notification entirely. This Windows utility sends digital silence during quiet periods so the M300 stays awake and ready for the next sound.
+The S.M.S.L M300 USB DAC can go idle between sounds. When the next sound plays, the DAC takes a moment to wake up. That delay can cut off the beginning of a sound or swallow a short app notification entirely. This Windows utility sends digital silence during quiet periods so the M300 stays awake and ready for the next sound. This may work for other systems with a similarly quick to sleep sound card/DAC. I've had a few Razer laptops that this would have been useful for. 
 
-The author has used this keep-alive method with their M300 for two years with no observed adverse issues. It targets the **default Windows playback device**, so select the M300 as your output before starting. It should work on other Windows setups where the M300 driver accepts the stream described below. To check your setup, leave the utility running past the idle interval that normally causes the cutoff, then play a short notification through the M300 and listen for its beginning.
+I've used this keep-alive method with my M300 for two years with no observed adverse issues. It targets the **default Windows playback device**, so select the M300 (or main DAC) as your output before starting. It should work on other Windows setups where the M300 driver accepts the stream described below. To check your setup, leave the utility running past the idle interval that normally causes the cutoff, then play a short notification through the M300 and listen for its beginning.
 
 ## Quick start
 
@@ -28,7 +28,7 @@ To stop the current session, open the playback window from the taskbar and press
 
 ## CPU use
 
-On the author's Windows PC with the SMSL USB DAC selected, the Python process used **0.078 seconds of CPU time in 60 seconds of steady playback**, about **0.13% of one logical core** on average (Python 3.13). This measures the utility after startup. Windows audio services and driver CPU time are outside that measurement, and results will vary by system.
+A lot of work went into minimizing CPU usage on Windows 11. With the SMSL USB DAC selected, the Python process used **0.078 seconds of CPU time in 60 seconds of steady playback**, about **0.13% of one logical core** on average (Python 3.13). This measures the utility after startup. Windows audio services and driver CPU time are outside that measurement, and results will vary by system. Test system was a 10th gen Intel i9.
 
 ## How it works
 
